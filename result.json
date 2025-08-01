@@ -1,0 +1,26 @@
+[
+  {
+    "name1": "Precious",
+    "score1": 15,
+    "name2": "Chris",
+    "score2": 62,
+    "average": 38,
+    "message": "This connection needs a software update - some love and care."
+  },
+  {
+    "name1": "Rose",
+    "score1": 18,
+    "name2": "Jack",
+    "score2": 78,
+    "average": 48,
+    "message": "This connection needs a software update - some love and care."
+  },
+  {
+    "name1": "Anna",
+    "score1": 0,
+    "name2": "Richard",
+    "score2": 90,
+    "average": 45,
+    "message": "This connection needs a software update - some love and care."
+  }
+]
